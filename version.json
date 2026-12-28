@@ -1,7 +1,7 @@
 {
-  "latestVersion": "1.0.3",
-  "latestVersionCode": 103,
+  "latestVersion": "1.1.0",
+  "latestVersionCode": 110,
   "forceUpdate": false,
-  "downloadUrl": "https://github.com/zzardnet/putting-distance-calculator/releases/download/v1.0.3/PuttingCalculator-v1.apk",
-  "message": "퍼팅 거리 계산기 최신 버전 1.0.3이 출시되었습니다. 최신 버전으로 업데이트해주세요."
+  "downloadUrl": "https://play.google.com/store/apps/details?id=com.eueueueu.puttspeed",
+  "message": "퍼팅 거리 계산기 1.1.0이 출시되었습니다. 거리 및 방향 보정 기능이 추가되었습니다. 최신 버전으로 업데이트해 주세요."
 }
